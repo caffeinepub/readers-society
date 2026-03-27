@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.12 0.035 240;
+    --foreground: 0.96 0.01 85;
+    --card: 0.15 0.04 240;
+    --card-foreground: 0.96 0.01 85;
+    --popover: 0.18 0.045 240;
+    --popover-foreground: 0.96 0.01 85;
+    --primary: 0.72 0.14 75;
+    --primary-foreground: 0.12 0.035 240;
+    --secondary: 0.28 0.13 305;
+    --secondary-foreground: 0.96 0.01 85;
+    --muted: 0.18 0.04 240;
+    --muted-foreground: 0.65 0.03 240;
+    --accent: 0.72 0.14 75;
+    --accent-foreground: 0.12 0.035 240;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.96 0.01 85;
+    --border: 0.25 0.05 240;
+    --input: 0.2 0.045 240;
+    --ring: 0.72 0.14 75;
+    --chart-1: 0.72 0.14 75;
+    --chart-2: 0.28 0.13 305;
+    --chart-3: 0.55 0.12 200;
+    --chart-4: 0.65 0.15 160;
+    --chart-5: 0.7 0.18 30;
+    --sidebar: 0.1 0.04 245;
+    --sidebar-foreground: 0.96 0.01 85;
+    --sidebar-primary: 0.72 0.14 75;
+    --sidebar-primary-foreground: 0.12 0.035 240;
+    --sidebar-accent: 0.18 0.05 240;
+    --sidebar-accent-foreground: 0.96 0.01 85;
+    --sidebar-border: 0.22 0.045 240;
+    --sidebar-ring: 0.72 0.14 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Playfair Display", serif;
+  }
+}
